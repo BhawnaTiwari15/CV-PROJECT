@@ -1,6 +1,6 @@
 Project Title
 
-Face Detection and Attendance System using OpenCV and Face Recognition
+Face Detection and Attendance System using OpenCV and gace Recognition
 
 **Objective**
 
